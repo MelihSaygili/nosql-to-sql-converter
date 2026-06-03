@@ -1,0 +1,534 @@
+[
+  {
+    "calisan_id": 2001,
+    "ad": "Ahmet",
+    "soyad": "Yilmaz",
+    "tc_kimlik": "12345678901",
+    "email": "ahmet.yilmaz@sirket.com",
+    "telefon": "+90-532-111-2233",
+    "dogum_tarihi": "1985-03-15",
+    "cinsiyet": "Erkek",
+    "medeni_durum": "Evli",
+    "aktif": true,
+    "maas": 18500.00,
+    "prim_yuzdesi": 12.5,
+    "yonetici_mi": false,
+    "aciklama": null,
+    "departman": {
+      "departman_kodu": "IT-001",
+      "departman_adi": "Bilgi Teknolojileri",
+      "kat": 3,
+      "bina": "A Blok"
+    },
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Kocaeli",
+      "ilce": "Izmit",
+      "mahalle": "Yenidogan",
+      "sokak": "Ataturk Cad. No:14",
+      "posta_kodu": "41000"
+    },
+    "egitim": {
+      "universite": "Kocaeli Universitesi",
+      "bolum": "Bilgisayar Muhendisligi",
+      "derece": "Lisans",
+      "mezuniyet_yili": 2008,
+      "not_ortalamasi": 3.45
+    },
+    "sertifikalar": [
+      {"sertifika_adi": "AWS Solutions Architect", "kurum": "Amazon", "yil": 2021, "gecerlilik": "2024"},
+      {"sertifika_adi": "Python Professional", "kurum": "Python Institute", "yil": 2020, "gecerlilik": "2023"},
+      {"sertifika_adi": "Scrum Master", "kurum": "Scrum Alliance", "yil": 2022, "gecerlilik": "2025"}
+    ],
+    "projeler": [
+      {
+        "proje_kodu": "PRJ-001",
+        "proje_adi": "E-Ticaret Platformu",
+        "baslangic": "2023-01-10",
+        "bitis": "2023-12-31",
+        "durum": "tamamlandi",
+        "butce": 250000.00,
+        "rol": "Tech Lead",
+        "gorevler": [
+          {"gorev": "Backend Gelistirme", "sure_gun": 120, "tamamlandi_mi": true},
+          {"gorev": "API Tasarimi", "sure_gun": 45, "tamamlandi_mi": true},
+          {"gorev": "Performans Optimizasyonu", "sure_gun": 30, "tamamlandi_mi": true}
+        ]
+      },
+      {
+        "proje_kodu": "PRJ-002",
+        "proje_adi": "Mobil Uygulama",
+        "baslangic": "2024-01-15",
+        "bitis": null,
+        "durum": "devam_ediyor",
+        "butce": 180000.00,
+        "rol": "Danisman",
+        "gorevler": [
+          {"gorev": "Mimari Tasarim", "sure_gun": 20, "tamamlandi_mi": true},
+          {"gorev": "Code Review", "sure_gun": 60, "tamamlandi_mi": false}
+        ]
+      }
+    ],
+    "yetenekler": ["Python", "Java", "Docker", "Kubernetes", "PostgreSQL", "Redis"],
+    "diller": ["Turkce", "Ingilizce", "Almanca"]
+  },
+  {
+    "calisan_id": 2002,
+    "ad": "Zeynep",
+    "soyad": "Kaya",
+    "tc_kimlik": "23456789012",
+    "email": "zeynep.kaya@sirket.com",
+    "telefon": "+90-505-222-3344",
+    "dogum_tarihi": "1990-07-22",
+    "cinsiyet": "Kadin",
+    "medeni_durum": "Bekar",
+    "aktif": true,
+    "maas": 14200.00,
+    "prim_yuzdesi": 8.0,
+    "yonetici_mi": false,
+    "aciklama": "Yuksek performansli calisan",
+    "departman": {
+      "departman_kodu": "FIN-001",
+      "departman_adi": "Finans",
+      "kat": 5,
+      "bina": "B Blok"
+    },
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Istanbul",
+      "ilce": "Kadikoy",
+      "mahalle": "Moda",
+      "sokak": "Moda Cad. No:88",
+      "posta_kodu": "34710"
+    },
+    "egitim": {
+      "universite": "Bogazici Universitesi",
+      "bolum": "Isletme",
+      "derece": "Yuksek Lisans",
+      "mezuniyet_yili": 2013,
+      "not_ortalamasi": 3.82
+    },
+    "sertifikalar": [
+      {"sertifika_adi": "CFA Level 1", "kurum": "CFA Institute", "yil": 2018, "gecerlilik": "Sureli"},
+      {"sertifika_adi": "Excel Advanced", "kurum": "Microsoft", "yil": 2019, "gecerlilik": "Sureli"}
+    ],
+    "projeler": [
+      {
+        "proje_kodu": "PRJ-003",
+        "proje_adi": "Mali Raporlama Sistemi",
+        "baslangic": "2023-03-01",
+        "bitis": "2023-09-30",
+        "durum": "tamamlandi",
+        "butce": 95000.00,
+        "rol": "Proje Yoneticisi",
+        "gorevler": [
+          {"gorev": "Gereksinim Analizi", "sure_gun": 15, "tamamlandi_mi": true},
+          {"gorev": "Tedarikci Gorusmesi", "sure_gun": 10, "tamamlandi_mi": true},
+          {"gorev": "Teslim Raporu", "sure_gun": 5, "tamamlandi_mi": true}
+        ]
+      }
+    ],
+    "yetenekler": ["Excel", "SAP", "PowerBI", "SQL", "Python"],
+    "diller": ["Turkce", "Ingilizce"]
+  },
+  {
+    "calisan_id": 2003,
+    "ad": "Murat",
+    "soyad": "Demir",
+    "tc_kimlik": "34567890123",
+    "email": "murat.demir@sirket.com",
+    "telefon": "+90-542-333-4455",
+    "dogum_tarihi": "1978-11-05",
+    "cinsiyet": "Erkek",
+    "medeni_durum": "Evli",
+    "aktif": false,
+    "maas": 22000.00,
+    "prim_yuzdesi": 15.0,
+    "yonetici_mi": true,
+    "aciklama": "Emekliye ayrildi",
+    "departman": {
+      "departman_kodu": "HR-001",
+      "departman_adi": "Insan Kaynaklari",
+      "kat": 2,
+      "bina": "A Blok"
+    },
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Ankara",
+      "ilce": "Cankaya",
+      "mahalle": "Kizilay",
+      "sokak": "Ataturk Bulvari No:55",
+      "posta_kodu": "06420"
+    },
+    "egitim": {
+      "universite": "ODTU",
+      "bolum": "Endustriyel Muhendislik",
+      "derece": "Lisans",
+      "mezuniyet_yili": 2001,
+      "not_ortalamasi": 3.10
+    },
+    "sertifikalar": [
+      {"sertifika_adi": "PHR", "kurum": "HRCI", "yil": 2010, "gecerlilik": "2023"},
+      {"sertifika_adi": "Lean Six Sigma Green Belt", "kurum": "ASQ", "yil": 2015, "gecerlilik": "Sureli"},
+      {"sertifika_adi": "ISO 9001 Lead Auditor", "kurum": "BSI", "yil": 2017, "gecerlilik": "2024"}
+    ],
+    "projeler": [
+      {
+        "proje_kodu": "PRJ-004",
+        "proje_adi": "IK Dijital Donusum",
+        "baslangic": "2022-06-01",
+        "bitis": "2023-06-30",
+        "durum": "tamamlandi",
+        "butce": 320000.00,
+        "rol": "Sponsor",
+        "gorevler": [
+          {"gorev": "Vizyon Belirleme", "sure_gun": 5, "tamamlandi_mi": true},
+          {"gorev": "Butce Onay", "sure_gun": 3, "tamamlandi_mi": true}
+        ]
+      },
+      {
+        "proje_kodu": "PRJ-005",
+        "proje_adi": "Yetenek Yonetimi Platformu",
+        "baslangic": "2023-09-01",
+        "bitis": "2024-03-31",
+        "durum": "tamamlandi",
+        "butce": 140000.00,
+        "rol": "Sponsor",
+        "gorevler": [
+          {"gorev": "Stratejik Planlama", "sure_gun": 8, "tamamlandi_mi": true}
+        ]
+      },
+      {
+        "proje_kodu": "PRJ-006",
+        "proje_adi": "Performans Degerlendirme 2024",
+        "baslangic": "2024-01-01",
+        "bitis": null,
+        "durum": "iptal",
+        "butce": 0.00,
+        "rol": "Sponsor",
+        "gorevler": []
+      }
+    ],
+    "yetenekler": ["Liderlik", "Stratejik Planlama", "Koçluk", "SAP HR"],
+    "diller": ["Turkce", "Ingilizce", "Fransizca"]
+  },
+  {
+    "calisan_id": 2004,
+    "ad": "Elif",
+    "soyad": "Sahin",
+    "tc_kimlik": "45678901234",
+    "email": "elif.sahin@sirket.com",
+    "telefon": "+90-553-444-5566",
+    "dogum_tarihi": "1995-02-28",
+    "cinsiyet": "Kadin",
+    "medeni_durum": "Bekar",
+    "aktif": true,
+    "maas": 16800.00,
+    "prim_yuzdesi": 10.0,
+    "yonetici_mi": false,
+    "aciklama": null,
+    "departman": {
+      "departman_kodu": "IT-001",
+      "departman_adi": "Bilgi Teknolojileri",
+      "kat": 3,
+      "bina": "A Blok"
+    },
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Kocaeli",
+      "ilce": "Gebze",
+      "mahalle": "Cayirova",
+      "sokak": "Sanayi Cad. No:22",
+      "posta_kodu": "41400"
+    },
+    "egitim": {
+      "universite": "Gebze Teknik Universitesi",
+      "bolum": "Yazilim Muhendisligi",
+      "derece": "Lisans",
+      "mezuniyet_yili": 2018,
+      "not_ortalamasi": 3.71
+    },
+    "sertifikalar": [
+      {"sertifika_adi": "Google Cloud Professional", "kurum": "Google", "yil": 2023, "gecerlilik": "2026"},
+      {"sertifika_adi": "Kubernetes Administrator", "kurum": "CNCF", "yil": 2022, "gecerlilik": "2025"}
+    ],
+    "projeler": [
+      {
+        "proje_kodu": "PRJ-001",
+        "proje_adi": "E-Ticaret Platformu",
+        "baslangic": "2023-01-10",
+        "bitis": "2023-12-31",
+        "durum": "tamamlandi",
+        "butce": 250000.00,
+        "rol": "Backend Developer",
+        "gorevler": [
+          {"gorev": "Mikroservis Gelistirme", "sure_gun": 90, "tamamlandi_mi": true},
+          {"gorev": "CI/CD Pipeline", "sure_gun": 25, "tamamlandi_mi": true}
+        ]
+      },
+      {
+        "proje_kodu": "PRJ-002",
+        "proje_adi": "Mobil Uygulama",
+        "baslangic": "2024-01-15",
+        "bitis": null,
+        "durum": "devam_ediyor",
+        "butce": 180000.00,
+        "rol": "Full Stack Developer",
+        "gorevler": [
+          {"gorev": "React Native Gelistirme", "sure_gun": 80, "tamamlandi_mi": false},
+          {"gorev": "API Entegrasyonu", "sure_gun": 20, "tamamlandi_mi": false}
+        ]
+      }
+    ],
+    "yetenekler": ["Python", "Go", "React", "Docker", "PostgreSQL"],
+    "diller": ["Turkce", "Ingilizce"]
+  },
+  {
+    "calisan_id": 2005,
+    "ad": "Hasan",
+    "soyad": "Ozturk",
+    "tc_kimlik": "56789012345",
+    "email": "hasan.ozturk@sirket.com",
+    "telefon": "+90-512-555-6677",
+    "dogum_tarihi": "1982-09-10",
+    "cinsiyet": "Erkek",
+    "medeni_durum": "Evli",
+    "aktif": true,
+    "maas": 31500.00,
+    "prim_yuzdesi": 20.0,
+    "yonetici_mi": true,
+    "aciklama": "Genel Mudur Yardimcisi",
+    "departman": {
+      "departman_kodu": "MGT-001",
+      "departman_adi": "Ust Yonetim",
+      "kat": 8,
+      "bina": "C Blok"
+    },
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Istanbul",
+      "ilce": "Besiktas",
+      "mahalle": "Levent",
+      "sokak": "Levent Cad. No:1",
+      "posta_kodu": "34330"
+    },
+    "egitim": {
+      "universite": "Bilkent Universitesi",
+      "bolum": "Ekonomi",
+      "derece": "MBA",
+      "mezuniyet_yili": 2007,
+      "not_ortalamasi": 3.95
+    },
+    "sertifikalar": [
+      {"sertifika_adi": "PMP", "kurum": "PMI", "yil": 2012, "gecerlilik": "2024"},
+      {"sertifika_adi": "ITIL v4", "kurum": "Axelos", "yil": 2019, "gecerlilik": "Sureli"},
+      {"sertifika_adi": "Executive Leadership", "kurum": "Harvard Business School", "yil": 2021, "gecerlilik": "Sureli"}
+    ],
+    "projeler": [
+      {
+        "proje_kodu": "PRJ-007",
+        "proje_adi": "Dijital Strateji 2024",
+        "baslangic": "2024-01-01",
+        "bitis": "2024-12-31",
+        "durum": "devam_ediyor",
+        "butce": 1500000.00,
+        "rol": "Proje Sponsoru",
+        "gorevler": [
+          {"gorev": "Strateji Dokumani", "sure_gun": 10, "tamamlandi_mi": true},
+          {"gorev": "Yatirimci Sunumu", "sure_gun": 5, "tamamlandi_mi": true},
+          {"gorev": "Yil Sonu Degerlendirme", "sure_gun": 5, "tamamlandi_mi": false}
+        ]
+      },
+      {
+        "proje_kodu": "PRJ-008",
+        "proje_adi": "ISO 27001 Sertifikasyonu",
+        "baslangic": "2023-07-01",
+        "bitis": "2024-01-31",
+        "durum": "tamamlandi",
+        "butce": 85000.00,
+        "rol": "Ust Yonetim Temsilcisi",
+        "gorevler": [
+          {"gorev": "Denetim Destegi", "sure_gun": 12, "tamamlandi_mi": true}
+        ]
+      }
+    ],
+    "yetenekler": ["Stratejik Yonetim", "Finansal Analiz", "Risk Yonetimi", "Liderlik"],
+    "diller": ["Turkce", "Ingilizce", "Ispanyolca"]
+  },
+  {
+    "calisan_id": 2006,
+    "ad": "Ayse",
+    "soyad": "Celik",
+    "tc_kimlik": "67890123456",
+    "email": "ayse.celik@sirket.com",
+    "telefon": "+90-533-666-7788",
+    "dogum_tarihi": "1993-05-17",
+    "cinsiyet": "Kadin",
+    "medeni_durum": "Evli",
+    "aktif": true,
+    "maas": 12500.00,
+    "prim_yuzdesi": 7.5,
+    "yonetici_mi": false,
+    "aciklama": null,
+    "departman": {
+      "departman_kodu": "MKT-001",
+      "departman_adi": "Pazarlama",
+      "kat": 4,
+      "bina": "B Blok"
+    },
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Ankara",
+      "ilce": "Yenimahalle",
+      "mahalle": "Batikent",
+      "sokak": "Barıs Cad. No:33",
+      "posta_kodu": "06370"
+    },
+    "egitim": {
+      "universite": "Hacettepe Universitesi",
+      "bolum": "Halkla Iliskiler",
+      "derece": "Lisans",
+      "mezuniyet_yili": 2016,
+      "not_ortalamasi": 3.28
+    },
+    "sertifikalar": [
+      {"sertifika_adi": "Google Ads", "kurum": "Google", "yil": 2020, "gecerlilik": "Yillik"},
+      {"sertifika_adi": "HubSpot Inbound", "kurum": "HubSpot", "yil": 2021, "gecerlilik": "Yillik"},
+      {"sertifika_adi": "Meta Blueprint", "kurum": "Meta", "yil": 2022, "gecerlilik": "Yillik"}
+    ],
+    "projeler": [
+      {
+        "proje_kodu": "PRJ-009",
+        "proje_adi": "Marka Yenileme 2023",
+        "baslangic": "2023-02-01",
+        "bitis": "2023-08-31",
+        "durum": "tamamlandi",
+        "butce": 65000.00,
+        "rol": "Sosyal Medya Uzmani",
+        "gorevler": [
+          {"gorev": "Icerik Stratejisi", "sure_gun": 30, "tamamlandi_mi": true},
+          {"gorev": "Kampanya Yonetimi", "sure_gun": 45, "tamamlandi_mi": true},
+          {"gorev": "Analiz Raporu", "sure_gun": 10, "tamamlandi_mi": true}
+        ]
+      }
+    ],
+    "yetenekler": ["Sosyal Medya", "SEO", "Icerik Uretimi", "Canva", "Adobe Photoshop"],
+    "diller": ["Turkce", "Ingilizce"]
+  },
+  {
+    "calisan_id": 2007,
+    "ad": "Kemal",
+    "soyad": "Arslan",
+    "tc_kimlik": "78901234567",
+    "email": "kemal.arslan@sirket.com",
+    "telefon": "+90-544-777-8899",
+    "dogum_tarihi": "1988-12-03",
+    "cinsiyet": "Erkek",
+    "medeni_durum": "Bekar",
+    "aktif": true,
+    "maas": 19200.00,
+    "prim_yuzdesi": 11.0,
+    "yonetici_mi": false,
+    "aciklama": "Uzaktan calisma izinli",
+    "departman": {
+      "departman_kodu": "IT-001",
+      "departman_adi": "Bilgi Teknolojileri",
+      "kat": 3,
+      "bina": "A Blok"
+    },
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Izmir",
+      "ilce": "Karsiyaka",
+      "mahalle": "Atakent",
+      "sokak": "Cumhuriyet Bul. No:77",
+      "posta_kodu": "35580"
+    },
+    "egitim": {
+      "universite": "Ege Universitesi",
+      "bolum": "Bilgisayar Muhendisligi",
+      "derece": "Lisans",
+      "mezuniyet_yili": 2011,
+      "not_ortalamasi": 3.55
+    },
+    "sertifikalar": [
+      {"sertifika_adi": "Red Hat RHCE", "kurum": "Red Hat", "yil": 2016, "gecerlilik": "2024"},
+      {"sertifika_adi": "Terraform Associate", "kurum": "HashiCorp", "yil": 2023, "gecerlilik": "2026"}
+    ],
+    "projeler": [
+      {
+        "proje_kodu": "PRJ-010",
+        "proje_adi": "Bulut Gecis Projesi",
+        "baslangic": "2023-10-01",
+        "bitis": null,
+        "durum": "devam_ediyor",
+        "butce": 420000.00,
+        "rol": "Cloud Architect",
+        "gorevler": [
+          {"gorev": "Altyapi Tasarimi", "sure_gun": 40, "tamamlandi_mi": true},
+          {"gorev": "Pilot Uygulama", "sure_gun": 60, "tamamlandi_mi": true},
+          {"gorev": "Tam Gecis", "sure_gun": 90, "tamamlandi_mi": false}
+        ]
+      }
+    ],
+    "yetenekler": ["Linux", "Terraform", "AWS", "Azure", "Ansible", "Python"],
+    "diller": ["Turkce", "Ingilizce"]
+  },
+  {
+    "calisan_id": 2008,
+    "ad": "Fatma",
+    "soyad": "Korkmaz",
+    "tc_kimlik": "89012345678",
+    "email": "fatma.korkmaz@sirket.com",
+    "telefon": "+90-507-888-9900",
+    "dogum_tarihi": "1997-08-25",
+    "cinsiyet": "Kadin",
+    "medeni_durum": "Bekar",
+    "aktif": true,
+    "maas": 11800.00,
+    "prim_yuzdesi": 6.0,
+    "yonetici_mi": false,
+    "aciklama": null,
+    "departman": {
+      "departman_kodu": "FIN-001",
+      "departman_adi": "Finans",
+      "kat": 5,
+      "bina": "B Blok"
+    },
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Istanbul",
+      "ilce": "Sisli",
+      "mahalle": "Nisantasi",
+      "sokak": "Tesvikiye Cad. No:44",
+      "posta_kodu": "34367"
+    },
+    "egitim": {
+      "universite": "Marmara Universitesi",
+      "bolum": "Muhasebe",
+      "derece": "Lisans",
+      "mezuniyet_yili": 2020,
+      "not_ortalamasi": 3.40
+    },
+    "sertifikalar": [
+      {"sertifika_adi": "SMMM Stajyer", "kurum": "TURMOB", "yil": 2021, "gecerlilik": "Sureli"}
+    ],
+    "projeler": [
+      {
+        "proje_kodu": "PRJ-011",
+        "proje_adi": "E-Fatura Entegrasyonu",
+        "baslangic": "2024-02-01",
+        "bitis": "2024-05-31",
+        "durum": "tamamlandi",
+        "butce": 28000.00,
+        "rol": "Mali Analist",
+        "gorevler": [
+          {"gorev": "Mevzuat Arastirma", "sure_gun": 10, "tamamlandi_mi": true},
+          {"gorev": "Test Sureci", "sure_gun": 15, "tamamlandi_mi": true}
+        ]
+      }
+    ],
+    "yetenekler": ["Excel", "QuickBooks", "Logo Tiger", "SAP FI"],
+    "diller": ["Turkce", "Ingilizce"]
+  }
+]

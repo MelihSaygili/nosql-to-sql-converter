@@ -1,0 +1,9 @@
+{
+  "id": 1,
+  "customer": "Ayşe",
+  "orders": [
+    {"item": "kalem", "qty": 2, "price": 5.5},
+    {"item": "defter", "qty": 1, "price": 12.0},
+    {"item": "silgi", "qty": 3, "price": 2.0}
+  ]
+}

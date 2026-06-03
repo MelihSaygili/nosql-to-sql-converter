@@ -1,0 +1,8 @@
+[
+  {"person": "Ali",   "adres": {"sehir": "Kocaeli",  "ilce": "Izmit",    "mahalle": "Yenidogan"}},
+  {"person": "Ayse",  "adres": {"sehir": "Kocaeli",  "ilce": "Izmit",    "mahalle": "Serdar"}},
+  {"person": "Veli",  "adres": {"sehir": "Kocaeli",  "ilce": "Korfez",   "mahalle": "Hereke"}},
+  {"person": "Fatma", "adres": {"sehir": "Istanbul", "ilce": "Kadikoy",  "mahalle": "Moda"}},
+  {"person": "Hasan", "adres": {"sehir": "Istanbul", "ilce": "Kadikoy",  "mahalle": "Fenerbahce"}},
+  {"person": "Zeynep","adres": {"sehir": "Istanbul", "ilce": "Besiktas", "mahalle": "Levent"}}
+]

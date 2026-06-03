@@ -1,0 +1,9 @@
+{
+  "id": 1,
+  "name": "Mehmet",
+  "address": {
+    "city": "Kocaeli",
+    "district": "İzmit",
+    "zip": "41000"
+  }
+}

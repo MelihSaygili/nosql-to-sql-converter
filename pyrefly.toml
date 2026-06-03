@@ -1,0 +1,9 @@
+# pyrefly.toml
+# Pyrefly linter yapilandirmasi
+# Belge: https://pyrefly.org/configuration
+
+# Python 3.13 yorumlayicisini kullan (PyQt6 burada kurulu)
+python_interpreter = "C:/Program Files/Python313/python.exe"
+
+# Eksik import uyarilari kapat (PyQt6 stublari yok)
+ignore_missing_imports = true

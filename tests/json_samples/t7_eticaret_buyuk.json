@@ -1,0 +1,187 @@
+[
+  {
+    "musteri_id": 1001,
+    "ad": "Ahmet",
+    "soyad": "Yilmaz",
+    "email": "ahmet.yilmaz@email.com",
+    "telefon": "+90-532-111-2233",
+    "aktif": true,
+    "puan": 4.8,
+    "not": null,
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Kocaeli",
+      "ilce": "Izmit",
+      "mahalle": "Yenidogan",
+      "posta_kodu": "41000"
+    },
+    "siparisler": [
+      {
+        "siparis_no": "ORD-2024-001",
+        "tarih": "2024-01-15",
+        "durum": "tamamlandi",
+        "toplam": 450.75,
+        "urunler": [
+          {"urun_adi": "Laptop Cantasi", "adet": 1, "birim_fiyat": 299.99, "kategori": "Aksesuar"},
+          {"urun_adi": "Mouse Pad", "adet": 2, "birim_fiyat": 49.99, "kategori": "Aksesuar"},
+          {"urun_adi": "USB Hub", "adet": 1, "birim_fiyat": 89.90, "kategori": "Elektronik"}
+        ]
+      },
+      {
+        "siparis_no": "ORD-2024-015",
+        "tarih": "2024-03-22",
+        "durum": "kargoda",
+        "toplam": 1299.00,
+        "urunler": [
+          {"urun_adi": "Mekanik Klavye", "adet": 1, "birim_fiyat": 1299.00, "kategori": "Elektronik"}
+        ]
+      }
+    ],
+    "etiketler": ["vip", "sadik_musteri", "teknoloji"]
+  },
+  {
+    "musteri_id": 1002,
+    "ad": "Zeynep",
+    "soyad": "Kaya",
+    "email": "zeynep.kaya@email.com",
+    "telefon": "+90-505-222-3344",
+    "aktif": true,
+    "puan": 3.5,
+    "not": "Kargo adresi farkli olabilir",
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Istanbul",
+      "ilce": "Kadikoy",
+      "mahalle": "Moda",
+      "posta_kodu": "34710"
+    },
+    "siparisler": [
+      {
+        "siparis_no": "ORD-2024-032",
+        "tarih": "2024-02-08",
+        "durum": "tamamlandi",
+        "toplam": 87.50,
+        "urunler": [
+          {"urun_adi": "Notebook", "adet": 3, "birim_fiyat": 24.90, "kategori": "Kirtasiye"},
+          {"urun_adi": "Tiklamali Kalem Seti", "adet": 1, "birim_fiyat": 12.90, "kategori": "Kirtasiye"}
+        ]
+      }
+    ],
+    "etiketler": ["yeni_musteri"]
+  },
+  {
+    "musteri_id": 1003,
+    "ad": "Murat",
+    "soyad": "Demir",
+    "email": "murat.demir@email.com",
+    "telefon": "+90-542-333-4455",
+    "aktif": false,
+    "puan": 2.1,
+    "not": null,
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Ankara",
+      "ilce": "Cankaya",
+      "mahalle": "Kizilay",
+      "posta_kodu": "06420"
+    },
+    "siparisler": [
+      {
+        "siparis_no": "ORD-2023-198",
+        "tarih": "2023-11-30",
+        "durum": "iptal",
+        "toplam": 0.00,
+        "urunler": []
+      },
+      {
+        "siparis_no": "ORD-2024-005",
+        "tarih": "2024-01-03",
+        "durum": "tamamlandi",
+        "toplam": 599.90,
+        "urunler": [
+          {"urun_adi": "Bluetooth Kulaklik", "adet": 1, "birim_fiyat": 599.90, "kategori": "Elektronik"}
+        ]
+      }
+    ],
+    "etiketler": ["pasif", "sorunlu_hesap"]
+  },
+  {
+    "musteri_id": 1004,
+    "ad": "Elif",
+    "soyad": "Sahin",
+    "email": "elif.sahin@email.com",
+    "telefon": "+90-553-444-5566",
+    "aktif": true,
+    "puan": 5.0,
+    "not": null,
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Kocaeli",
+      "ilce": "Gebze",
+      "mahalle": "Cayirova",
+      "posta_kodu": "41400"
+    },
+    "siparisler": [
+      {
+        "siparis_no": "ORD-2024-077",
+        "tarih": "2024-04-10",
+        "durum": "hazirlaniyor",
+        "toplam": 2150.00,
+        "urunler": [
+          {"urun_adi": "Monitör 27inc", "adet": 1, "birim_fiyat": 1850.00, "kategori": "Elektronik"},
+          {"urun_adi": "HDMI Kablo", "adet": 2, "birim_fiyat": 75.00, "kategori": "Aksesuar"},
+          {"urun_adi": "Monitör Kolu", "adet": 1, "birim_fiyat": 150.00, "kategori": "Aksesuar"}
+        ]
+      },
+      {
+        "siparis_no": "ORD-2024-088",
+        "tarih": "2024-04-22",
+        "durum": "tamamlandi",
+        "toplam": 349.00,
+        "urunler": [
+          {"urun_adi": "Webcam HD", "adet": 1, "birim_fiyat": 349.00, "kategori": "Elektronik"}
+        ]
+      },
+      {
+        "siparis_no": "ORD-2024-101",
+        "tarih": "2024-05-01",
+        "durum": "tamamlandi",
+        "toplam": 99.90,
+        "urunler": [
+          {"urun_adi": "Mousepad XL", "adet": 1, "birim_fiyat": 99.90, "kategori": "Aksesuar"}
+        ]
+      }
+    ],
+    "etiketler": ["vip", "kurumsal", "teknoloji", "sadik_musteri"]
+  },
+  {
+    "musteri_id": 1005,
+    "ad": "Hasan",
+    "soyad": "Ozturk",
+    "email": "hasan.ozturk@email.com",
+    "telefon": "+90-512-555-6677",
+    "aktif": true,
+    "puan": 4.2,
+    "not": "Fatura adresi farkli",
+    "adres": {
+      "ulke": "Türkiye",
+      "sehir": "Istanbul",
+      "ilce": "Besiktas",
+      "mahalle": "Levent",
+      "posta_kodu": "34330"
+    },
+    "siparisler": [
+      {
+        "siparis_no": "ORD-2024-055",
+        "tarih": "2024-03-15",
+        "durum": "tamamlandi",
+        "toplam": 4299.00,
+        "urunler": [
+          {"urun_adi": "Oyuncu Laptop", "adet": 1, "birim_fiyat": 3999.00, "kategori": "Elektronik"},
+          {"urun_adi": "Laptop Sogutma Padi", "adet": 1, "birim_fiyat": 300.00, "kategori": "Aksesuar"}
+        ]
+      }
+    ],
+    "etiketler": ["premium", "oyuncu"]
+  }
+]
